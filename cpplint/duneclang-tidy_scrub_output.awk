@@ -26,7 +26,7 @@ BEGIN {
     }
 
     # Don't complain about TLVL_** defines
-    if ($0 ~ /TLVL_/) {
+    if ($0 ~ /#define.*TLVL_/) {
        next
     }
 
@@ -53,7 +53,7 @@ BEGIN {
 	next
     }
 
-    if ($0 ~ /TRACE_NAME/) {
+    if ($0 ~ /#define.*TRACE_NAME/) {
         next
     }
 

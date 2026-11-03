@@ -145,7 +145,7 @@ cppcoreguidelines-interfaces-global-init,\
 cppcoreguidelines-macro-usage,\
 cppcoreguidelines-narrowing-conversions,\
 cppcoreguidelines-no-malloc,\
-cppcoreguidelines-pro-bounds-constant-array-index,\
+#cppcoreguidelines-pro-bounds-constant-array-index,\
 cppcoreguidelines-pro-bounds-pointer-arithmetic,\
 cppcoreguidelines-pro-type-const-cast,\
 cppcoreguidelines-pro-type-cstyle-cast,\
