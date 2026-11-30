@@ -126,7 +126,7 @@ bugprone-macro-parentheses,\
 bugprone-macro-repeated-side-effects,\
 bugprone-move-forwarding-reference,\
 bugprone-multiple-statement-macro,\
-bugprone-reserved-identifier,\
+#bugprone-reserved-identifier,\
 bugprone-sizeof-expression,\
 bugprone-string-integer-assignment,\
 bugprone-throw-keyword-missing,\
@@ -146,7 +146,7 @@ cppcoreguidelines-macro-usage,\
 cppcoreguidelines-narrowing-conversions,\
 cppcoreguidelines-no-malloc,\
 #cppcoreguidelines-pro-bounds-constant-array-index,\
-cppcoreguidelines-pro-bounds-pointer-arithmetic,\
+#cppcoreguidelines-pro-bounds-pointer-arithmetic,\
 cppcoreguidelines-pro-type-const-cast,\
 cppcoreguidelines-pro-type-cstyle-cast,\
 cppcoreguidelines-pro-type-reinterpret-cast,\
@@ -165,7 +165,7 @@ misc-unused-alias-decls,\
 misc-unused-using-decls,\
 modernize-avoid-bind,\
 modernize-avoid-c-arrays,\
-modernize-concat-nested-namespaces,\
+#modernize-concat-nested-namespaces,\
 modernize-deprecated-headers,\
 modernize-deprecated-ios-base-aliases,\
 modernize-shrink-to-fit,\

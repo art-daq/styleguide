@@ -30,6 +30,11 @@ BEGIN {
        next
     }
 
+    # Ignore Qt Generated files
+    if ($0 ~ /build\/.*\/moc_.*\.cpp/) {
+        next
+    }
+
     # Get rid of complainst about BOOST expansions
     if ($0 ~ /Calling.*test_method/) {
 	    in_boost_lint=1
