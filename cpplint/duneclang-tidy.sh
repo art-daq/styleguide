@@ -252,6 +252,9 @@ if [[ -e $tmpdir/compile_commands.json ]]; then
 
     sed -r -i 's!\-I(\s*\S+/v[0-9]\S+/include)(\s+)!\-isystem\1\2!g' $tmpdir/compile_commands.json
 
+    # ELF, Dec-10-2026: Turn off warnings about __COUNTER__
+    sed -r -i 's/-pedantic/-pedantic -Wno-c2y-extensions/g' $tmpdir/compile_commands.json
+
 else
     cat<<EOF >&2
 
