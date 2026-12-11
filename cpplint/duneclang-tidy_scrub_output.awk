@@ -33,7 +33,7 @@ BEGIN {
     }
 
     # Ignore Qt Generated files
-    if ($0 ~ /build\/.*\/moc_.*\.cpp/) {
+    if ($0 ~ /build\/.*\/moc_.*\.cpp/ || $0 ~ /build\/.*\/ui_.*\.h/) {
         in_generated_code = 1
         next
     }
