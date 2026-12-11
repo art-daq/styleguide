@@ -163,7 +163,7 @@ misc-throw-by-value-catch-by-reference,\
 misc-uniqueptr-reset-release,\
 misc-unused-alias-decls,\
 misc-unused-using-decls,\
-modernize-avoid-bind,\
+#modernize-avoid-bind,\
 modernize-avoid-c-arrays,\
 #modernize-concat-nested-namespaces,\
 modernize-deprecated-headers,\

@@ -4,6 +4,8 @@ BEGIN {
 
     in_boost_lint=0
 
+    in_generated_code=0
+
     work_area_dir=ENVIRON["DBT_AREA_ROOT"]
 }
 
@@ -32,6 +34,7 @@ BEGIN {
 
     # Ignore Qt Generated files
     if ($0 ~ /build\/.*\/moc_.*\.cpp/) {
+        in_generated_code = 1
         next
     }
 
@@ -41,12 +44,13 @@ BEGIN {
         next
     }
 
-    if (in_boost_lint == 1 || in_serialization_lint == 1) {
+    if (in_boost_lint == 1 || in_generated_code == 1) {
         if ($0 ~ /note:/) {
             next
         }
     }
     in_boost_lint = 0
+    in_generated_code = 0
 
     # Also ignore bad things that happen in exception tests
     if ($0 ~ /BOOST_.*_EXCEPTION/) {
